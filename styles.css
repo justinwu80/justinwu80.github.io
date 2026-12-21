@@ -500,3 +500,11 @@ section > p {
         transition: none !important;
     }
 }
+
+.entry.featured + .entry.featured {
+    margin-top: 1rem;
+}
+
+.archive-list {
+    margin-top: 1.25rem;
+}
